@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>William Zhao · 孤独主义 · 映像派油画</title>
+  <meta name="description" content="映像派油画 · 孤独主义艺术哲学">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ Navigation ============ -->
+  <nav class="nav" role="navigation">
+    <a href="#home" class="nav-logo">✦ 孤独主义</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="菜单">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="#home">首页</a></li>
+      <li><a href="#gallery">作品</a></li>
+      <li><a href="#about">关于</a></li>
+      <li><a href="#philosophy">理念</a></li>
+      <li><a href="#contact">联系</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============ Home ============ -->
+  <section id="pageHome" class="page active">
+    <div class="hero">
+      <div class="hero-bg">
+        <div class="slide" style="background-image: url('images/hero-1.jpg');"></div>
+        <div class="slide" style="background-image: url('images/hero2.jpg');"></div>
+        <div class="slide" style="background-image: url('images/hero3.jpg');"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-decoration"></div>
+        <div class="hero-tag">—— 孤独主义 ——</div>
+        <h1>William Zhao</h1>
+        <p>中国映像派油画家 · 在孤独中寻找光的形状</p>
+        <a href="#gallery" class="btn-gold">探索作品</a>
+      </div>
+    </div>
+    <div class="hero-indicators">
+      <span class="dot active" onclick="goToSlide(0)"></span>
+      <span class="dot" onclick="goToSlide(1)"></span>
+      <span class="dot" onclick="goToSlide(2)"></span>
+    </div>
+  </section>
+
+  <!-- ============ Gallery ============ -->
+  <section id="pageGallery" class="page">
+    <div class="section-header">
+      <h2>作品</h2>
+      <p class="subtitle" style="margin-bottom:0.5rem;color:#666;">GALLERY</p>
+      <div class="line"></div>
+    </div>
+    <div class="gallery-grid" id="galleryGrid">
+      <!-- rendered by JS -->
+    </div>
+  </section>
+
+  <!-- ============ About ============ -->
+  <section id="pageAbout" class="page">
+    <div class="section-header">
+      <h2>关于</h2>
+      <p class="subtitle" style="margin-bottom:0.5rem;color:#666;">ABOUT</p>
+      <div class="line"></div>
+    </div>
+    <div class="about-container">
+      <div class="about-image">
+        <img src="images/portrait.jpg" alt="画家肖像" style="width:100%;height:100%;object-fit:cover;border-radius:2px;">
+      </div>
+      <div class="about-text">
+        <h2>William Zhao</h2>
+        <p class="subtitle">中国映像派画家 · 孤独主义倡导者</p>
+        <p>
+          中国油画家，生于1980年代，自幼习画。早年受印象派大师莫奈、西斯莱影响，后逐渐形成自己独特的"映像派"风格——将客观物象通过主观情感的滤镜重新呈现，画面既保留物象的可辨识性，又充满情感的张力。
+        </p>
+        <p>
+          2018年开始提出"孤独主义"创作理念，认为孤独不是消极的情感状态，而是人类最本真的存在方式。在喧嚣的时代里，他的画作试图为观者提供一方可以安静呼吸的空间。
+        </p>
+        <p>
+          作品曾多次参加国内外展览，被多家美术馆和私人收藏家收藏。现居北京，专注于油画创作与艺术理念的探索。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Philosophy ============ -->
+  <section id="pagePhilosophy" class="page">
+    <div class="section-header">
+      <h2>理念</h2>
+      <p class="subtitle" style="margin-bottom:0.5rem;color:#666;">PHILOSOPHY</p>
+      <div class="line"></div>
+    </div>
+    <div class="philosophy">
+      <div class="quote-mark">"</div>
+      <blockquote>
+        孤独不是空虚，而是灵魂的满盈。<br>
+        当一个人学会与孤独相处，<br>
+        他才真正开始听见自己内心的声音。
+      </blockquote>
+      <p class="attribution">—— 孤独主义宣言</p>
+
+      <div class="philosophy-body">
+        <p>
+          在这个被信息和噪音填满的时代，我们越来越害怕独处。手机里的通知、社交媒体上的点赞、永不停歇的社交——我们用一切来逃避那个最根本的问题：当一切安静下来，我是谁？
+        </p>
+        <p>
+          孤独主义不是厌世，不是逃避，而是一种主动的选择。选择在喧嚣中保留一块寂静的领地，选择与自己真诚地对话，选择用孤独的滤光镜去看待世界——于是，平凡的事物显露出了它们被忽略的美。
+        </p>
+        <p>
+          映像派画风中的光影模糊、轮廓朦胧，正是孤独主义者眼中的世界：不必一切清晰，不必一切分明。在模糊中，我们看见了比清晰更多的东西。
+        </p>
+        <p>
+          每一幅画，都是一次孤独的抵达。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Contact ============ -->
+  <section id="pageContact" class="page">
+    <div class="section-header">
+      <h2>联系</h2>
+      <p class="subtitle" style="margin-bottom:0.5rem;color:#666;">CONTACT</p>
+      <div class="line"></div>
+    </div>
+    <div class="contact-container">
+      <form class="contact-form" onsubmit="handleContactSubmit(event)">
+        <input type="text" placeholder="您的姓名" required>
+        <input type="email" placeholder="您的邮箱" required>
+        <textarea placeholder="想说的话……" required></textarea>
+        <button type="submit" class="btn-gold" style="align-self:flex-start;">发送消息</button>
+      </form>
+      <div class="contact-social">
+        <a href="#" target="_blank" rel="noopener">微信</a>
+        <a href="#" target="_blank" rel="noopener">微博</a>
+        <a href="#" target="_blank" rel="noopener">Instagram</a>
+        <a href="#" target="_blank" rel="noopener">站酷</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Footer ============ -->
+  <footer class="footer">
+    <p>© 2024 孤独主义 · William Zhao &nbsp;|&nbsp; 映像派 · 布面油画</p>
+  </footer>
+
+  <!-- ============ Modal ============ -->
+  <div class="modal-overlay" id="artModal">
+    <button class="modal-close" onclick="closeModal()">&times;</button>
+    <div class="modal-content">
+      <div class="modal-image" id="modalImage"></div>
+      <div class="modal-info">
+        <h2 id="modalTitle"></h2>
+        <p class="meta" id="modalMeta"></p>
+        <p class="description" id="modalDesc"></p>
+        <div class="modal-nav">
+          <button onclick="prevArt()">← 上一幅</button>
+          <button onclick="nextArt()">下一幅 →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
